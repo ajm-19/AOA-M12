@@ -1,6 +1,6 @@
 
 # EX 2E Pattern Matching using Manacher's Algorithm.
-## DATE : 24/04/2026
+## DATE : 
 
 ## AIM:
 To write a Java program for the following constraints.

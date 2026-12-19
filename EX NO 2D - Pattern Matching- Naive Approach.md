@@ -1,5 +1,5 @@
 # EX 2D Pattern Matching using Naive Approach.
-## DATE : 22/04/2026
+## DATE : 
 
 ## AIM:
 To write a Java program to for given constraints.
